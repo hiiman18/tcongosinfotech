@@ -1,0 +1,22 @@
+import React from 'react'
+import Hero from './Hero'
+import Hero2 from './Hero2'
+import Hero3 from './Hero3'
+import Hero4 from './Hero4'
+import Footer from './Footer'
+
+const Body = () => {
+  return (
+    
+      <div  className='min-h-screen w-full bg-[#08080F] '>
+        <Hero/>
+        <Hero2/>
+        <Hero3/>
+        <Hero4/>
+        <Footer/>
+      </div>
+    
+  )
+}
+
+export default Body
